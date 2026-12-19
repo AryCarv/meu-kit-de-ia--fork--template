@@ -54,7 +54,7 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Resumir e-mails que recebo diariamente, pois todos os dias tenho que abrir minha "caixa de entrada" para ler os e-mails mais importantes e descartar aqueles que estão na "caixa de span" e outros em "promocionais"._
+> Resumir e-mails que recebo diariamente, pois todos os dias tenho que abrir minha "caixa de entrada" para ler os e-mails mais importantes e descartar aqueles que estão na "caixa de span" e outros em "promocionais".
 
 ### Meus Atalhos
 
